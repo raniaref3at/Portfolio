@@ -593,10 +593,10 @@ export default function App() {
             </p>
           </AnimatedSection>
           <AnimatedSection delay={100}>
-            <div className="grid sm:grid-cols-3 gap-5 mb-12">
+            <div className="flex flex-col sm:flex-row justify-center gap-5 mb-12">
               <a
                 href="mailto:rania.hagras.refaat@gmail.com"
-                className="group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-violet-500/40 hover:bg-white/[0.08] transition-all duration-300 flex flex-col items-center gap-3"
+                className="group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-violet-500/40 hover:bg-white/[0.08] transition-all duration-300 flex flex-col items-center gap-3 sm:w-72"
               >
                 <div className="p-3 bg-violet-500/20 rounded-full group-hover:bg-violet-500/30 transition-colors">
                   <Mail size={22} className="text-violet-400" />
@@ -606,19 +606,8 @@ export default function App() {
                   <p className="text-sm text-gray-300 font-medium break-all">rania.hagras.refaat@gmail.com</p>
                 </div>
               </a>
-              <a
-                href="tel:+2001211710435"
-                className="group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-violet-500/40 hover:bg-white/[0.08] transition-all duration-300 flex flex-col items-center gap-3"
-              >
-                <div className="p-3 bg-violet-500/20 rounded-full group-hover:bg-violet-500/30 transition-colors">
-                  <Phone size={22} className="text-violet-400" />
-                </div>
-                <div>
-                  <p className="text-xs text-gray-500 mb-1">Phone</p>
-                  <p className="text-sm text-gray-300 font-medium">+20 01211710435</p>
-                </div>
-              </a>
-              <div className="group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-violet-500/40 hover:bg-white/[0.08] transition-all duration-300 flex flex-col items-center gap-3 cursor-default">
+
+              <div className="group bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-violet-500/40 hover:bg-white/[0.08] transition-all duration-300 flex flex-col items-center gap-3 cursor-default sm:w-72">
                 <div className="p-3 bg-violet-500/20 rounded-full group-hover:bg-violet-500/30 transition-colors">
                   <MapPin size={22} className="text-violet-400" />
                 </div>
